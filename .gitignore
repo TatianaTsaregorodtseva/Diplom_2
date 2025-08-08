@@ -1,0 +1,10 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+.idea/
+.venv/
+.pytest_cache
+pycache/**
+.tests/pycache
+
+
